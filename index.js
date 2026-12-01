@@ -1,7 +1,7 @@
 const images = 
             ["myother.png", 
             
-            "meincomp.png", 
+            "./meincomp.png", 
              
             ];
 let myimg = document.querySelector(".imgdp");
